@@ -1,0 +1,20 @@
+body {
+    margin: 20px;
+    font-family: verdana;;
+}
+.img-pp{
+    width: 150px;
+    border-radius: 10px;
+}
+.card{
+    display: flex;
+    padding: 20px;
+    justify-content: space-around;
+    width: 400px;
+    margin: 0px auto;
+    background: #A9E5BB;
+    border-bottom: 6px solid #F7B32B;
+    text-align: center;
+}
+
+
